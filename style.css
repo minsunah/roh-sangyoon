@@ -1,0 +1,377 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    background: #F2EFE6;
+    color: #111;
+    font-family: Pretendard, 'Malgun Gothic', sans-serif;
+    font-size: clamp(14px, 1.39vw, 20px);
+    line-height: 1.75
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+a:hover {
+    opacity: .65
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #111;
+    color: #fff;
+    z-index: 10
+}
+
+nav {
+    max-width: 1440px;
+    margin: auto;
+    height: 64px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+nav div {
+    display: flex;
+    gap: 3vw
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700
+}
+
+main {
+    max-width: 1440px;
+    margin: auto
+}
+
+section {
+    min-height: min(944px, 65.56vw);
+    padding: 4.2% 4.2% 3%;
+    scroll-margin-top: 64px
+}
+
+h1,
+h2,
+.details h3,
+.italic {
+    font-family: 'Times New Roman', serif;
+    font-weight: 400;
+    line-height: .98
+}
+
+h1,
+h2 {
+    font-size: clamp(44px, 10.4vw, 150px);
+    letter-spacing: -.045em
+}
+
+h1 {
+    white-space: nowrap;
+    font-size: clamp(42px, 10.6vw, 153px)
+}
+
+h3 {
+    font-size: clamp(24px, 3.3vw, 48px);
+    line-height: 1.25
+}
+
+h4 {
+    font-size: clamp(23px, 3.33vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -.035em
+}
+
+p+p {
+    margin-top: 1.3em
+}
+
+.sub {
+    border-bottom: 1px solid #777;
+    padding-bottom: 24px;
+    margin-bottom: 5%
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    gap: 3%;
+    margin-top: 4%
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5%
+}
+
+th,
+td {
+    text-align: left;
+    border-bottom: 1px solid #aaa;
+    padding: 9px 12px;
+    font-weight: 400
+}
+
+th {
+    width: 23%;
+    font-weight: 600
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    object-fit: cover
+}
+
+figcaption {
+    font-size: .8em;
+    line-height: 1.4;
+    margin-top: 7px
+}
+
+.hero {
+    padding-top: 100px
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    gap: 6%;
+    align-items: center;
+    margin: 6% 6% 0
+}
+
+.hero-grid img {
+    height: clamp(280px, 39vw, 560px);
+    object-position: center 42%
+}
+
+.italic {
+    font-style: italic;
+    font-size: clamp(48px, 7.5vw, 108px);
+    margin: 20px 0 32px
+}
+
+.hero h4,
+.end h4 {
+    font-size: clamp(20px, 2.1vw, 30px);
+    margin-bottom: 18px
+}
+
+.growth .split {
+    grid-template-columns: 32% 1fr
+}
+
+.growth figure {
+    margin-top: 35px
+}
+
+.growth img {
+    height: clamp(280px, 36vw, 520px)
+}
+
+article {
+    border-bottom: 1px solid #aaa;
+    padding: 10px 0 14px
+}
+
+article p {
+    line-height: 1.55
+}
+
+article:last-child {
+    border: 0
+}
+
+.workhead {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1px solid #777;
+    padding-bottom: 14px;
+    gap: 10px
+}
+
+.workhead h2 {
+    font-size: clamp(35px, 9.6vw, 138px);
+    white-space: nowrap
+}
+
+.workhead b {
+    white-space: nowrap;
+    font-size: .85em
+}
+
+.workgrid {
+    display: grid;
+    grid-template-columns: 62% 1fr;
+    gap: 3%;
+    align-items: center;
+    margin-top: 7%
+}
+
+.workgrid img {
+    height: clamp(250px, 38vw, 548px)
+}
+
+.details h3 {
+    font-size: clamp(45px, 8.6vw, 124px);
+    letter-spacing: -.04em
+}
+
+.meta {
+    line-height: 1.3;
+    margin-top: 8px
+}
+
+.credit {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid #777;
+    padding-top: 14px;
+    margin-top: 18px;
+    font-size: .9em
+}
+
+.description {
+    margin-top: clamp(24px, 4.5vw, 65px)
+}
+
+.watch {
+    display: block;
+    border-bottom: 1px solid #777;
+    padding: 12px 0;
+    margin-top: 32px;
+    font-size: .9em
+}
+
+.reverse .workgrid {
+    grid-template-columns: 37% 1fr
+}
+
+.reverse figure {
+    order: 2
+}
+
+.personal .workgrid {
+    grid-template-columns: 52% 1fr
+}
+
+.personal figure {
+    width: 72%;
+    margin: auto
+}
+
+.personal img {
+    object-position: center 40%
+}
+
+blockquote {
+    margin-top: 36px
+}
+
+small {
+    font-size: .8em
+}
+
+.attitude .split {
+    border-top: 1px solid #888;
+    padding-top: 25px;
+    margin-bottom: 40px
+}
+
+.end {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #777;
+    min-height: min(944px, 80vw)
+}
+
+.end h2 {
+    white-space: nowrap
+}
+
+.end a {
+    margin-top: 55px;
+    border-bottom: 1px solid #777;
+    padding: 10px 0;
+    width: 100%
+}
+
+@media(max-width:700px) {
+    nav {
+        height: 55px
+    }
+
+    nav div {
+        gap: 12px;
+        font-size: 12px
+    }
+
+    section {
+        padding: 35px 5%;
+        min-height: auto
+    }
+
+    .hero {
+        padding-top: 85px
+    }
+
+    .hero-grid,
+    .split,
+    .growth .split,
+    .workgrid,
+    .reverse .workgrid,
+    .personal .workgrid {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .hero-grid {
+        margin: 25px 0
+    }
+
+    .reverse figure {
+        order: 0
+    }
+
+    .workhead {
+        flex-wrap: wrap
+    }
+
+    .workhead h2 {
+        white-space: normal
+    }
+
+    .personal figure {
+        width: 100%
+    }
+
+    .end {
+        min-height: 65vh
+    }
+
+    .credit {
+        font-size: 13px
+    }
+}
